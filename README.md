@@ -18,7 +18,7 @@ Senior Full Stack Engineer | AI & Generative AI
 ---
 
 ### 🚀 About Me
-- 💻 **7+ years** of experience building scalable backend & full-stack systems
+- 💻 **8+ years** of experience building scalable backend & full-stack systems
 - 🤖 Currently focused on **AI, Generative AI, RAG, LLMs, and AI Agents**
 - 🏗️ Strong in System Design, Microservices, NestJS, and Cloud (AWS)
 - 📍 Based in Bangladesh
